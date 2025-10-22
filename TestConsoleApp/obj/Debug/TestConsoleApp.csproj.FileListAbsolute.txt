@@ -1,0 +1,10 @@
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\bin\Debug\TestConsoleApp.exe.config
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\bin\Debug\TestConsoleApp.exe
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\bin\Debug\TestConsoleApp.pdb
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\bin\Debug\testPZ1_MathLibrary.dll
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\bin\Debug\testPZ1_MathLibrary.pdb
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\obj\Debug\TestConsoleApp.csproj.AssemblyReference.cache
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\obj\Debug\TestConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\obj\Debug\TestCons.2CFAAC6B.Up2Date
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\obj\Debug\TestConsoleApp.exe
+C:\Users\leray\source\repos\MathLibraryProject\math-library-project\TestConsoleApp\obj\Debug\TestConsoleApp.pdb
