@@ -18,6 +18,7 @@ namespace testPZ1_MathLibrary
 
             return a + b;
         }
+
         /// <summary>
         /// Вычитает из первого числа второе.
         /// </summary>
@@ -28,6 +29,7 @@ namespace testPZ1_MathLibrary
 
             return a - b;
         }
+
         /// <summary>
         /// Умножает первое число на второе.
         /// </summary>
@@ -38,8 +40,10 @@ namespace testPZ1_MathLibrary
 
             return a * b;
         }
+
         /// <summary>
         /// Делит первое число на второе.
+        //Добавлено исклюяение
         /// </summary>
         public static double Divide(double a, double b)
         {
@@ -48,8 +52,10 @@ namespace testPZ1_MathLibrary
             return a / b;
         }
 
+
         /// <summary>
         /// Проверяет является ли число простым
+        //Оптимизировано
         /// </summary>
         public static bool IsPrime(int num)
         {
@@ -68,6 +74,7 @@ namespace testPZ1_MathLibrary
 
         /// <summary>
         /// Возведение число num в степень power.
+        //Оптимизировано
         /// </summary>
         public static double Power(double num, double power)
         {
@@ -76,6 +83,7 @@ namespace testPZ1_MathLibrary
 
         /// <summary>
         /// Вычисляет факториал числа (с проверкой на неотрицательность аргумента).
+        //Оптимизировано
         /// </summary>
         public static int Factorial(int n)
         {
@@ -92,8 +100,10 @@ namespace testPZ1_MathLibrary
             return result;
         }
 
+
         /// <summary>
         /// Решает квадратное уравнение. Метод возвращает bool (имеет ли уравнение действительные корни), а корни возвращает через out-параметры.
+        //Оптимизировано
         /// </summary>
         public static bool SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
         {
@@ -102,7 +112,7 @@ namespace testPZ1_MathLibrary
 
             if (a == 0)
             {
-                // Это линейное уравнение, а не квадратное
+                // Это линейное уравнение, а не квадатное
                 if (b != 0)
                 {
                     x1 = -c / b;
