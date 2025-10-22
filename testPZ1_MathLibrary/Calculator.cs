@@ -140,5 +140,52 @@ namespace testPZ1_MathLibrary
                 return true;
             }
         }
+        /// <summary>
+        /// Вычисляет площадь круга по радиусу
+        /// </summary>
+        public static double CircleArea(double radius)
+        {
+            if (radius < 0)
+                throw new ArgumentException("Радиус не может быть отрицательным");
+            if (double.IsNaN(radius))
+                throw new ArgumentException("Радиус не может быть NaN");
+
+            return Math.PI * radius * radius;
+        }
+
+        /// <summary>
+        /// Конвертирует температуру из Цельсия в Фаренгейт
+        /// </summary>
+        public static double CelsiusToFahrenheit(double celsius)
+        {
+            if (double.IsNaN(celsius))
+                throw new ArgumentException("Температура не может быть NaN");
+
+            return celsius * 9 / 5 + 32;
+        }
+
+        /// <summary>
+        /// Конвертирует температуру из Фаренгейта в Цельсий
+        /// </summary>
+        public static double FahrenheitToCelsius(double fahrenheit)
+        {
+            if (double.IsNaN(fahrenheit))
+                throw new ArgumentException("Температура не может быть NaN");
+
+            return (fahrenheit - 32) * 5 / 9;
+        }
+
+        /// <summary>
+        /// Вычисляет гипотенузу прямоугольного треугольника по катетам
+        /// </summary>
+        public static double Hypotenuse(double a, double b)
+        {
+            if (a < 0 || b < 0)
+                throw new ArgumentException("Длины катетов не могут быть отрицательными");
+            if (double.IsNaN(a) || double.IsNaN(b))
+                throw new ArgumentException("Длины катетов не могут быть NaN");
+
+            return Math.Sqrt(a * a + b * b);
+        }
     }
 }
