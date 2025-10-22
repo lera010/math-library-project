@@ -11,15 +11,33 @@ namespace testPZ1_MathLibrary
         /// <summary>
         /// Складывает первое и второе число.
         /// </summary>
-        public static double Add(double a, double b) { return a + b; }
+        public static double Add(double a, double b)
+        { // Добавил проверку на валидность чисел
+            if (double.IsNaN(a) || double.IsNaN(b))
+                throw new ArgumentException("Числа не могут быть NaN");
+
+            return a + b;
+        }
         /// <summary>
         /// Вычитает из первого числа второе.
         /// </summary>
-        public static double Subtract(double a, double b) { return a - b; }
+        public static double Subtract(double a, double b)
+        { // Добавил проверку на валидность чисел
+            if (double.IsNaN(a) || double.IsNaN(b))
+                throw new ArgumentException("Числа не могут быть NaN");
+
+            return a - b;
+        }
         /// <summary>
         /// Умножает первое число на второе.
         /// </summary>
-        public static double Multiply(double a, double b) { return a * b; }
+        public static double Multiply(double a, double b)
+        { // Добавил проверку на валидность чисел
+            if (double.IsNaN(a) || double.IsNaN(b))
+                throw new ArgumentException("Числа не могут быть NaN");
+
+            return a * b;
+        }
         /// <summary>
         /// Делит первое число на второе.
         /// </summary>
