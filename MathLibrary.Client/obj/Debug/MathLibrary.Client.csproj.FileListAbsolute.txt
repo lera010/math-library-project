@@ -1,0 +1,10 @@
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe.config
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.pdb
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\bin\Debug\testPZ1_MathLibrary.dll
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\bin\Debug\testPZ1_MathLibrary.pdb
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.AssemblyReference.cache
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.CoreCompileInputs.cache
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\obj\Debug\MathLibr.9D6013DE.Up2Date
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.exe
+C:\Users\leray\source\repos\testPZ1_MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.pdb

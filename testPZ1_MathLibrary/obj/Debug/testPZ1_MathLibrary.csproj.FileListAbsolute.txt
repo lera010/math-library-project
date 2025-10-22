@@ -1,0 +1,6 @@
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\bin\Debug\testPZ1_MathLibrary.dll
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\bin\Debug\testPZ1_MathLibrary.pdb
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\obj\Debug\testPZ1_MathLibrary.csproj.AssemblyReference.cache
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\obj\Debug\testPZ1_MathLibrary.csproj.CoreCompileInputs.cache
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\obj\Debug\testPZ1_MathLibrary.dll
+C:\Users\leray\source\repos\testPZ1_MathLibrary\testPZ1_MathLibrary\obj\Debug\testPZ1_MathLibrary.pdb
