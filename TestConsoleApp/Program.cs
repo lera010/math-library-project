@@ -79,29 +79,99 @@ namespace TestConsoleApp
             TestQuadraticEquation(0, 2, -4);   // 2x - 4 = 0, корень: 2
 
             Console.WriteLine("\n=== Тестирование завершено ===");
+            // Тестирование площади круга
+            Console.WriteLine("\n--- Площадь круга ---");
+            double[] radii = { 1, 2.5, 5, 10 };
+            foreach (double radius in radii)
+            {
+                try
+                {
+                    double area = Calculator.CircleArea(radius);
+                    Console.WriteLine($"Площадь круга с радиусом {radius} = {area:F2}");
+                }
+                catch (ArgumentException ex)
+                {
+                    Console.WriteLine($"Ошибка: {ex.Message}");
+                }
+            }
+
+            // Тестирование отрицательного радиуса
+            try
+            {
+                Calculator.CircleArea(-5);
+            }
+            catch (ArgumentException ex)
+            {
+                Console.WriteLine($"Ошибка с отрицательным радиусом: {ex.Message}");
+            }
+
+            // Тестирование конвертации температур
+            Console.WriteLine("\n--- Конвертация температур ---");
+            double[] celsiusTemps = { -40, 0, 20, 37, 100 };
+            foreach (double celsius in celsiusTemps)
+            {
+                double fahrenheit = Calculator.CelsiusToFahrenheit(celsius);
+                Console.WriteLine($"{celsius}°C = {fahrenheit:F1}°F");
+            }
+
+            Console.WriteLine();
+            double[] fahrenheitTemps = { -40, 32, 68, 98.6, 212 };
+            foreach (double fahrenheit in fahrenheitTemps)
+            {
+                double celsius = Calculator.FahrenheitToCelsius(fahrenheit);
+                Console.WriteLine($"{fahrenheit}°F = {celsius:F1}°C");
+            }
+
+            // Тестирование гипотенузы
+            Console.WriteLine("\n--- Расчет гипотенузы ---");
+            double[,] triangles = { { 3, 4, 5 }, { 5, 12, 13 }, { 8, 15, 17 } };
+            for (int i = 0; i < triangles.GetLength(0); i++)
+            {
+                double a = triangles[i, 0];
+                double b = triangles[i, 1];
+                double expected = triangles[i, 2];
+                double hypotenuse = Calculator.Hypotenuse(a, b);
+                Console.WriteLine($"Катеты {a} и {b} -> гипотенуза = {hypotenuse:F1} (ожидалось {expected})");
+            }
+
+            // Тестирование с дробными числами
+            double a2 = 1.5;
+            double b2 = 2.5;
+            double hyp = Calculator.Hypotenuse(a2, b2);
+            Console.WriteLine($"Катеты {a2} и {b2} -> гипотенуза = {hyp:F2}");
+
+            Console.WriteLine("\n=== Тестирование завершено ===");
         }
 
         static void TestQuadraticEquation(double a, double b, double c)
         {
-            double? x1, x2;
-            bool hasRealRoots = Calculator.SolveQuadratic(a, b, c, out x1, out x2);
-
-            Console.WriteLine($"Уравнение: {a}x^2 + {b}x + {c} = 0");
-            if (hasRealRoots)
+            try
             {
-                if (x1 == x2 || x1 == null || x2 == null)
+                double? x1, x2;
+                bool hasRealRoots = Calculator.SolveQuadratic(a, b, c, out x1, out x2);
+
+                Console.WriteLine($"Уравнение: {a}x² + {b}x + {c} = 0");
+                if (hasRealRoots)
                 {
-                    Console.WriteLine($"  Один корень: x = {x1}");
+                    if (x1 == x2)
+                    {
+                        Console.WriteLine($"  Один корень: x = {x1:F2}");
+                    }
+                    else
+                    {
+                        Console.WriteLine($"  Два корня: x1 = {x1:F2}, x2 = {x2:F2}");
+                    }
                 }
                 else
                 {
-                    Console.WriteLine($"  Два корня: x1 = {x1}, x2 = {x2}");
+                    Console.WriteLine("  Нет действительных корней");
                 }
             }
-            else
+            catch (Exception ex)
             {
-                Console.WriteLine("  Нет действительных корней");
+                Console.WriteLine($"  Ошибка: {ex.Message}");
             }
         }
+
     }
 }

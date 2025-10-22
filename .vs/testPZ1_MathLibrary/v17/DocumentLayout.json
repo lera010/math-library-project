@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\leray\\source\\repos\\MathLibraryProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6FBDDFA2-E5F3-474E-9757-66240FBDD009}|testPZ1_MathLibrary\\testPZ1_MathLibrary.csproj|c:\\users\\leray\\source\\repos\\mathlibraryproject\\testpz1_mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6FBDDFA2-E5F3-474E-9757-66240FBDD009}|testPZ1_MathLibrary\\testPZ1_MathLibrary.csproj|solutionrelative:testpz1_mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E838F235-773F-4415-9226-41FE46FA6A73}|TestConsoleApp\\TestConsoleApp.csproj|C:\\Users\\leray\\source\\repos\\MathLibraryProject\\testconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E838F235-773F-4415-9226-41FE46FA6A73}|TestConsoleApp\\TestConsoleApp.csproj|solutionrelative:testconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FBDDFA2-E5F3-474E-9757-66240FBDD009}|testPZ1_MathLibrary\\testPZ1_MathLibrary.csproj|c:\\users\\leray\\source\\repos\\mathlibraryproject\\testpz1_mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FBDDFA2-E5F3-474E-9757-66240FBDD009}|testPZ1_MathLibrary\\testPZ1_MathLibrary.csproj|solutionrelative:testpz1_mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58901FB8-A7F6-4399-8781-C06F300804ED}|MathLibrary.Client\\MathLibrary.Client.csproj|C:\\Users\\leray\\source\\repos\\MathLibraryProject\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,19 +26,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 212,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\leray\\source\\repos\\MathLibraryProject\\TestConsoleApp\\Program.cs",
               "RelativeDocumentMoniker": "TestConsoleApp\\Program.cs",
               "ToolTip": "C:\\Users\\leray\\source\\repos\\MathLibraryProject\\TestConsoleApp\\Program.cs",
               "RelativeToolTip": "TestConsoleApp\\Program.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwCIAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAmwHsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T17:04:07.849Z"
+              "WhenOpened": "2025-10-22T17:04:07.849Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -54,7 +55,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Calculator.cs",
               "DocumentMoniker": "C:\\Users\\leray\\source\\repos\\MathLibraryProject\\testPZ1_MathLibrary\\Calculator.cs",
               "RelativeDocumentMoniker": "testPZ1_MathLibrary\\Calculator.cs",
